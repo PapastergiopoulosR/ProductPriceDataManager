@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<umlmark-class version="0.8.1" icons="true" show-relationships="true" generalizations="true" realizations="true" 
+  associations="true" dependencies="false" nesting-rel="true" router="FAN">  
+  <interface id="1" language="java" name="controller.IController" project="5115_5326_ProductPriceReporter" 
+    file="/5115_5326_ProductPriceReporter/src/main/java/controller/IController.java" binary="false" 
+    corner="BOTTOM_RIGHT">    
+    <position height="312" width="401" x="42" y="119"/>    
+    <display resize-to-fit="false" stereotype="true" package="true" default-value="false" signature="true" sort="true" 
+      accessors="true" visibility="true">      
+      <attributes public="true" package="true" protected="true" private="true" static="false"/>      
+      <operations public="true" package="true" protected="true" private="false" static="false"/>    
+    </display>  
+  </interface>  
+  <class id="2" language="java" name="controller.ControllerImplementation" project="5115_5326_ProductPriceReporter" 
+    file="/5115_5326_ProductPriceReporter/src/main/java/controller/ControllerImplementation.java" binary="false" 
+    corner="BOTTOM_RIGHT">    
+    <position height="466" width="376" x="504" y="232"/>    
+    <display resize-to-fit="false" stereotype="true" package="true" default-value="false" signature="true" sort="true" 
+      accessors="true" visibility="true">      
+      <attributes public="true" package="true" protected="true" private="true" static="false"/>      
+      <operations public="true" package="true" protected="true" private="false" static="false"/>    
+    </display>  
+  </class>  
+  <class id="3" language="java" name="controller.ControllerFactory" project="5115_5326_ProductPriceReporter" 
+    file="/5115_5326_ProductPriceReporter/src/main/java/controller/ControllerFactory.java" binary="false" 
+    corner="BOTTOM_RIGHT">    
+    <position height="132" width="148" x="214" y="496"/>    
+    <display resize-to-fit="false" stereotype="true" package="true" default-value="false" signature="true" sort="true" 
+      accessors="true" visibility="true">      
+      <attributes public="true" package="true" protected="true" private="true" static="true"/>      
+      <operations public="true" package="true" protected="true" private="true" static="true"/>    
+    </display>  
+  </class>  
+  <realization id="4">    
+    <end type="SOURCE" refId="2"/>    
+    <end type="TARGET" refId="1"/>  
+  </realization>  
+  <classifier-attribute resize-to-fit="true" stereotype="true" package="true" default-value="false" signature="true" 
+    sort="true" accessors="true" visibility="true">    
+    <attributes public="true" package="true" protected="true" private="false" static="true"/>    
+    <operations public="true" package="true" protected="true" private="true" static="true"/>  
+  </classifier-attribute>  
+  <association-attribute labels="true" multiplicity="true"/>
+</umlmark-class>
